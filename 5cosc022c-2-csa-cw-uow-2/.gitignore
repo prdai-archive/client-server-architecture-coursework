@@ -1,0 +1,29 @@
+# Build output
+target/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+nbproject/private/
+nbactions.xml
+nb-configuration.xml.local
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Office lock files
+~$*
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
